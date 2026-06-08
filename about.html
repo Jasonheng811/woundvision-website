@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — WoundVision</title>
+<meta name="description" content="Why WoundVision exists: a portable, low-cost solution for the rural DFU care gap in Malaysia." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">W</div>
+      <div class="brand-name">Wound<em>Vision</em></div>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="features.html" data-page="features.html">Features</a>
+      <a href="setup.html" data-page="setup.html">Setup Guide</a>
+      <a href="guide.html" data-page="guide.html">Doctor / Patient</a>
+      <a href="team.html" data-page="team.html">Team</a>
+      <a href="download.html" data-page="download.html" class="nav-cta">Download App</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      <span>About</span>
+    </div>
+    <h1>Why <em>WoundVision</em> exists.</h1>
+    <p class="lead">Diabetic foot ulcers are a leading cause of preventable amputations in Malaysia. Our project began with a simple observation: the gap between rising case counts and the inability of rural healthcare to keep up with them.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px;">
+      <aside class="reveal">
+        <div class="section-tag">The Project</div>
+        <h2 class="section-title" style="font-size: clamp(28px, 3vw, 38px);">An Edge-AI based<br/><em>diabetic foot ulcer</em><br/>monitoring device.</h2>
+      </aside>
+      <div class="reveal" style="font-size: 16px; color: var(--ink-soft); line-height: 1.7;">
+        <p style="margin-bottom: 18px;">Healthcare delivery in rural and medically underserved areas of Malaysia continues to face persistent challenges due to infrastructural limitations, geographical isolation, and resource constraints. Clinics in these regions experience unreliable electricity, limited clean water, and unstable telecommunication networks.</p>
+        <p style="margin-bottom: 18px;">Globally, Diabetic Foot Ulcers affect approximately 18.6 million people each year. DFU precedes nearly 80% of diabetes-related lower-limb amputations and is strongly associated with increased morbidity and mortality.</p>
+        <p>WoundVision is a research project undertaken by five Electrical Engineering students at Universiti Malaya, with the goal of building a portable, low-cost, AI-assisted DFU monitoring system suitable for rural deployment.</p>
+      </div>
+    </div>
+    <div class="hero-photo reveal" style="margin-top: 56px;">
+      <img src="assets/images/product-device.jpg" alt="The WoundVision prototype — a Raspberry Pi 5 in a custom enclosure, connected to a smartphone" />
+      <div class="hero-photo-glow"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section problem">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">Problem Statement</div>
+      <h2 class="section-title">DFU cases are rising faster than <em>care can reach.</em></h2>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="num">01 / SUBJECTIVITY</div>
+        <h3>Visual checks aren't enough.</h3>
+        <p>Rural clinicians rely on subjective visual inspection due to limited specialist support and quantitative diagnostic tools.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="num">02 / CONNECTIVITY</div>
+        <h3>Cloud tools fail offline.</h3>
+        <p>Existing AI-based telehealth depends on high-bandwidth internet, making them unsuitable for rural deployment.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="num">03 / OUTCOME GAP</div>
+        <h3>Amputation outpaces detection.</h3>
+        <p>In Malaysia, DFU cases rose 47% (2013–2019) while amputations rose 63.5% — a disproportionately higher growth in severe outcomes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">Project Objectives</div>
+      <h2 class="section-title">Five goals guiding <em>this work.</em></h2>
+    </div>
+    <ol class="points-list">
+      <li class="reveal">
+        <div class="num">OBJECTIVE 01</div>
+        <div>
+          <h4>Analyse the rural care gap.</h4>
+          <p>Understand the key challenges faced by rural healthcare providers and diabetic patients in detecting and managing DFU.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="num">OBJECTIVE 02</div>
+        <div>
+          <h4>Investigate the limits of existing solutions.</h4>
+          <p>Examine why current DFU assessment and telehealth solutions fail in low-resource and low-connectivity environments.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="num">OBJECTIVE 03</div>
+        <div>
+          <h4>Propose a portable, low-cost system.</h4>
+          <p>Design a portable, low-cost, AI-assisted DFU monitoring system suitable for rural deployment.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="num">OBJECTIVE 04</div>
+        <div>
+          <h4>Integrate telehealth functionality.</h4>
+          <p>Enable remote consultation and follow-up while minimising data usage requirements.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="num">OBJECTIVE 05</div>
+        <div>
+          <h4>Prioritise usability and compliance.</h4>
+          <p>Ensure usability, data security, clinical reliability, and compliance with Malaysian healthcare regulations.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num"><em>+47%</em></div><div class="stat-label">DFU rise (2013–2019)</div></div>
+      <div class="stat"><div class="stat-num"><em>+63.5%</em></div><div class="stat-label">Amputation surge</div></div>
+      <div class="stat"><div class="stat-num"><em>80%</em></div><div class="stat-label">Of amputations preceded by DFU</div></div>
+      <div class="stat"><div class="stat-num">18.6M</div><div class="stat-label">DFU cases worldwide each year</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Wound<em>Vision</em></h3>
+        <p>An Edge-AI based diabetic foot ulcer monitoring device. Built at the Department of Electrical Engineering, Universiti Malaya.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download App</a></li>
+          <li><a href="setup.html">Setup Guide</a></li>
+          <li><a href="guide.html">User Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">The Problem</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="#">Progress Report</a></li>
+          <li><a href="#">Acknowledgements</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:woundvision@um.edu.my">woundvision@um.edu.my</a></li>
+          <li><a href="#">Faculty of Engineering</a></li>
+          <li><a href="#">Universiti Malaya</a></li>
+          <li><a href="#">50603 Kuala Lumpur</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 WOUNDVISION · RM-4 · UNIVERSITI MALAYA</div>
+      <div>KIE3012 · INTEGRATED DESIGN PROJECT 2025/26</div>
+    </div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

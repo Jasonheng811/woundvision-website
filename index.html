@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WoundVision — Edge-AI Diabetic Foot Ulcer Monitoring</title>
+<meta name="description" content="An Edge-AI based diabetic foot ulcer monitoring device for rural and home-based wound care, without cloud dependency." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">W</div>
+      <div class="brand-name">Wound<em>Vision</em></div>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="features.html" data-page="features.html">Features</a>
+      <a href="setup.html" data-page="setup.html">Setup Guide</a>
+      <a href="guide.html" data-page="guide.html">Doctor / Patient</a>
+      <a href="team.html" data-page="team.html">Team</a>
+      <a href="download.html" data-page="download.html" class="nav-cta">Download App</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="dot"></span>
+          <span>Edge-AI · Offline-First · Built for Rural Care</span>
+        </div>
+        <h1>Diabetic foot ulcer monitoring <em>without the cloud.</em></h1>
+        <p class="lead">WoundVision is a portable wound-monitoring system that pairs a Raspberry&nbsp;Pi 5 with a smartphone interface — delivering objective, quantitative wound assessment for patients and clinicians, even where the internet is unreliable.</p>
+        <div class="hero-ctas">
+          <a href="download.html" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+            Download the App
+          </a>
+          <a href="features.html" class="btn btn-ghost">
+            See how it works
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-bg-circle"></div>
+        <div class="hero-photo" style="position: relative; z-index: 1;">
+          <img src="assets/images/product-device.jpg" alt="WoundVision device — Raspberry Pi 5 in a custom enclosure connected to a smartphone" />
+          <div class="hero-photo-glow"></div>
+        </div>
+        <div class="floating-tag tag-1">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          100% Offline
+        </div>
+        <div class="floating-tag tag-2">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Real-time
+        </div>
+        <div class="floating-tag tag-3">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7L9 18l-5-5"/></svg>
+          83.6% Dice
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <div class="stat-num"><em>+47%</em></div>
+        <div class="stat-label">Rise in DFU cases in Malaysia (2013–2019)</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat-num"><em>+63.5%</em></div>
+        <div class="stat-label">Surge in diabetes-related amputations</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat-num">RM<em>475</em></div>
+        <div class="stat-label">Estimated prototype Bill of Materials</div>
+      </div>
+      <div class="stat reveal">
+        <div class="stat-num">0%</div>
+        <div class="stat-label">Cloud dependency — fully offline inference</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section problem">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">The Problem</div>
+      <h2 class="section-title">A quiet crisis in <em>rural diabetic care.</em></h2>
+      <p class="section-sub" style="color: rgba(255,255,255,.65);">Most existing wound-monitoring tools are subjective, expensive, or require continuous cloud access. WoundVision was built specifically to dissolve those barriers in low-resource environments.</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="num">01 / SUBJECTIVITY</div>
+        <h3>Visual checks aren't enough.</h3>
+        <p>Rural clinicians rely on visual inspection alone, leading to inconsistent wound assessments and missed signs of infection or non-healing.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="num">02 / CONNECTIVITY</div>
+        <h3>Cloud tools fail offline.</h3>
+        <p>Existing AI-based telehealth depends on high-bandwidth internet, making them unusable in geographically isolated clinics and rural homes.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="num">03 / OUTCOME GAP</div>
+        <h3>Amputation outpaces detection.</h3>
+        <p>In Malaysia, amputation cases grew faster than DFU incidence — a sign that early-warning and follow-up are systemically broken.</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 56px;">
+      <a href="about.html" class="btn btn-ghost" style="background: rgba(255,255,255,.05); color: white; border-color: rgba(255,255,255,.2);">Read the full story
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">From smartphone capture to <em>quantified healing,</em> in five steps.</h2>
+    </div>
+    <div class="workflow">
+      <div class="workflow-grid">
+        <div class="workflow-step reveal">
+          <div class="workflow-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <div class="workflow-num">STEP 01</div>
+          <div class="workflow-title">Capture</div>
+          <div class="workflow-desc">Patient takes a wound image with the WoundVision smartphone app.</div>
+        </div>
+        <div class="workflow-step reveal">
+          <div class="workflow-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="workflow-num">STEP 02</div>
+          <div class="workflow-title">Send</div>
+          <div class="workflow-desc">Image is transferred locally to the Raspberry Pi over the home Wi-Fi.</div>
+        </div>
+        <div class="workflow-step reveal">
+          <div class="workflow-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8h10M7 12h6M7 16h8"/></svg>
+          </div>
+          <div class="workflow-num">STEP 03</div>
+          <div class="workflow-title">Segment</div>
+          <div class="workflow-desc">U-Net + ResNet34 model performs offline semantic segmentation.</div>
+        </div>
+        <div class="workflow-step reveal">
+          <div class="workflow-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-7"/></svg>
+          </div>
+          <div class="workflow-num">STEP 04</div>
+          <div class="workflow-title">Measure</div>
+          <div class="workflow-desc">Wound area, severity, and healing change are computed in seconds.</div>
+        </div>
+        <div class="workflow-step reveal">
+          <div class="workflow-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg>
+          </div>
+          <div class="workflow-num">STEP 05</div>
+          <div class="workflow-title">Track</div>
+          <div class="workflow-desc">Smartphone app displays trends over time and shareable reports.</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 60px;">
+      <a href="features.html" class="btn btn-ghost">Explore all features
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Wound<em>Vision</em></h3>
+        <p>An Edge-AI based diabetic foot ulcer monitoring device. Built at the Department of Electrical Engineering, Universiti Malaya.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download App</a></li>
+          <li><a href="setup.html">Setup Guide</a></li>
+          <li><a href="guide.html">User Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">The Problem</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="#">Progress Report</a></li>
+          <li><a href="#">Acknowledgements</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:woundvision@um.edu.my">woundvision@um.edu.my</a></li>
+          <li><a href="#">Faculty of Engineering</a></li>
+          <li><a href="#">Universiti Malaya</a></li>
+          <li><a href="#">50603 Kuala Lumpur</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 WOUNDVISION · RM-4 · UNIVERSITI MALAYA</div>
+      <div>KIE3012 · INTEGRATED DESIGN PROJECT 2025/26</div>
+    </div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

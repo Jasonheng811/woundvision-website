@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Setup Guide — WoundVision</title>
+<meta name="description" content="Hardware assembly, app pairing, and first-scan walkthrough for the WoundVision device." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">W</div>
+      <div class="brand-name">Wound<em>Vision</em></div>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="features.html" data-page="features.html">Features</a>
+      <a href="setup.html" data-page="setup.html">Setup Guide</a>
+      <a href="guide.html" data-page="guide.html">Doctor / Patient</a>
+      <a href="team.html" data-page="team.html">Team</a>
+      <a href="download.html" data-page="download.html" class="nav-cta">Download App</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      <span>Setup Guide</span>
+    </div>
+    <h1>Setting up your <em>WoundVision device.</em></h1>
+    <p class="lead">Everything you need to assemble, power on, and pair the WoundVision device. Follow these steps in order — most users complete setup in under 10 minutes.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">Hardware</div>
+      <h2 class="section-title">What's <em>in the box.</em></h2>
+    </div>
+    <table class="bom-table">
+      <thead>
+        <tr><th>Component</th><th>Description</th><th>Qty</th><th class="num">Cost (RM)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Single Board Computer</strong></td><td>Raspberry Pi 5 (4GB)</td><td>1</td><td class="num">350</td></tr>
+        <tr><td><strong>Camera Module</strong></td><td>Smartphone camera (user-supplied)</td><td>1</td><td class="num">0</td></tr>
+        <tr><td><strong>Power Supply</strong></td><td>Rechargeable Li-ion battery</td><td>1</td><td class="num">30</td></tr>
+        <tr><td><strong>Display</strong></td><td>Smartphone display (user-supplied)</td><td>1</td><td class="num">0</td></tr>
+        <tr><td><strong>Cooling</strong></td><td>Heat sink &amp; fan</td><td>1</td><td class="num">20</td></tr>
+        <tr><td><strong>Storage</strong></td><td>High-speed microSD card</td><td>1</td><td class="num">40</td></tr>
+        <tr><td><strong>Casing</strong></td><td>Acrylic / 3D-printed enclosure</td><td>1</td><td class="num">15</td></tr>
+        <tr><td><strong>Cables</strong></td><td>USB and ribbon cables</td><td>1</td><td class="num">20</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="3">Total Bill of Materials</td><td class="num">RM 475</td></tr>
+      </tfoot>
+    </table>
+
+    <div class="callout reveal">
+      <strong>A note on cost.</strong>
+      The total bill of materials is a fraction of commercial DFU diagnostic tools, making the system economically viable for rural deployment and large-scale piloting.
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="section-tag">First-Time Setup</div>
+      <h2 class="section-title">Five steps to your <em>first scan.</em></h2>
+    </div>
+    <div class="setup-grid">
+      <div class="setup-card reveal">
+        <h3>Hardware Setup</h3>
+        <p>Get the device ready for first use.</p>
+        <ol class="steps-list">
+          <li><div><strong>Insert the microSD card.</strong><span>Slide the pre-flashed microSD into the Raspberry Pi 5 slot.</span></div></li>
+          <li><div><strong>Install the cooling.</strong><span>Attach the heat sink and fan, then close the enclosure.</span></div></li>
+          <li><div><strong>Connect power.</strong><span>Plug in the Li-ion battery or a 5V/5A USB-C adapter.</span></div></li>
+          <li><div><strong>Wait for the green LED.</strong><span>The status LED turns green once the server is ready.</span></div></li>
+        </ol>
+      </div>
+      <div class="setup-card reveal">
+        <h3>App Pairing</h3>
+        <p>Connect your smartphone to the device.</p>
+        <ol class="steps-list">
+          <li><div><strong>Connect to the network.</strong><span>Join your home Wi-Fi or the device's local hotspot (SSID: <code>WoundVision-XXXX</code>).</span></div></li>
+          <li><div><strong>Open the WoundVision app.</strong><span>The app auto-discovers nearby devices on the same network.</span></div></li>
+          <li><div><strong>Confirm the device ID.</strong><span>Match the ID shown in-app with the label on the unit.</span></div></li>
+          <li><div><strong>Grant camera permission.</strong><span>Required so the app can capture wound images.</span></div></li>
+          <li><div><strong>Take a calibration scan.</strong><span>A first calibration scan confirms the system is working end-to-end.</span></div></li>
+        </ol>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="download.html" class="btn btn-primary">Download the App
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Wound<em>Vision</em></h3>
+        <p>An Edge-AI based diabetic foot ulcer monitoring device. Built at the Department of Electrical Engineering, Universiti Malaya.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download App</a></li>
+          <li><a href="setup.html">Setup Guide</a></li>
+          <li><a href="guide.html">User Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">The Problem</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="#">Progress Report</a></li>
+          <li><a href="#">Acknowledgements</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:woundvision@um.edu.my">woundvision@um.edu.my</a></li>
+          <li><a href="#">Faculty of Engineering</a></li>
+          <li><a href="#">Universiti Malaya</a></li>
+          <li><a href="#">50603 Kuala Lumpur</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 WOUNDVISION · RM-4 · UNIVERSITI MALAYA</div>
+      <div>KIE3012 · INTEGRATED DESIGN PROJECT 2025/26</div>
+    </div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

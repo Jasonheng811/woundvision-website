@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Doctor / Patient Guide — WoundVision</title>
+<meta name="description" content="Step-by-step guides for both patients and clinicians using the WoundVision system." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">W</div>
+      <div class="brand-name">Wound<em>Vision</em></div>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="features.html" data-page="features.html">Features</a>
+      <a href="setup.html" data-page="setup.html">Setup Guide</a>
+      <a href="guide.html" data-page="guide.html">Doctor / Patient</a>
+      <a href="team.html" data-page="team.html">Team</a>
+      <a href="download.html" data-page="download.html" class="nav-cta">Download App</a>
+    </div>
+    <button class="menu-toggle" aria-label="Menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<section class="page-header">
+  <div class="container">
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      <span>Doctor / Patient Guide</span>
+    </div>
+    <h1>Two roles. <em>One shared record.</em></h1>
+    <p class="lead">WoundVision is built around two distinct user journeys — patients monitoring at home, and clinicians reviewing longitudinal data. Both interact with the same scan history, with different interfaces.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="guide-grid">
+      <div class="guide-card reveal">
+        <div class="role">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          For Patients
+        </div>
+        <h3>Monitor your wound from home, with confidence.</h3>
+        <p>Designed for daily self-monitoring. No medical knowledge needed.</p>
+        <ul class="guide-list">
+          <li><div class="step-n">1</div><div><strong>Power on the WoundVision device</strong> and wait for the indicator light.</div></li>
+          <li><div class="step-n">2</div><div><strong>Open the WoundVision app</strong> and connect to the same Wi-Fi.</div></li>
+          <li><div class="step-n">3</div><div><strong>Capture an image</strong> following the on-screen lighting cues.</div></li>
+          <li><div class="step-n">4</div><div><strong>Review the result</strong> — area, severity, and healing trend.</div></li>
+          <li><div class="step-n">5</div><div><strong>Share with your clinician</strong> via local export or QR code.</div></li>
+        </ul>
+      </div>
+      <div class="guide-card reveal">
+        <div class="role">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          For Clinicians
+        </div>
+        <h3>Objective wound metrics for follow-up care.</h3>
+        <p>Use longitudinal data to inform treatment decisions remotely.</p>
+        <ul class="guide-list">
+          <li><div class="step-n">1</div><div><strong>Open the patient's record</strong> in the WoundVision app.</div></li>
+          <li><div class="step-n">2</div><div><strong>Review chronological scans</strong> with overlay segmentation masks.</div></li>
+          <li><div class="step-n">3</div><div><strong>Inspect quantitative trend</strong> — area, healing rate, severity index.</div></li>
+          <li><div class="step-n">4</div><div><strong>Annotate findings</strong> and add notes to the patient's care plan.</div></li>
+          <li><div class="step-n">5</div><div><strong>Export reports</strong> in PDF for clinical records.</div></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top: 80px;">
+      <div class="section-head reveal">
+        <div class="section-tag">Best Practices</div>
+        <h2 class="section-title">Tips for the <em>best results.</em></h2>
+      </div>
+      <ol class="points-list">
+        <li class="reveal">
+          <div class="num">TIP 01</div>
+          <div>
+            <h4>Capture in consistent lighting.</h4>
+            <p>Natural daylight near a window gives the most reliable colour and texture for AI analysis. Avoid harsh shadows and direct sunlight.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">TIP 02</div>
+          <div>
+            <h4>Maintain the same distance.</h4>
+            <p>The app suggests an ideal distance of 25–30 cm. Keeping this constant across scans ensures wound area measurements are comparable over time.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">TIP 03</div>
+          <div>
+            <h4>Clean the wound first.</h4>
+            <p>If clinically appropriate, gently clean and pat dry the wound area before capturing. Loose bandage threads can confuse boundary segmentation.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">TIP 04</div>
+          <div>
+            <h4>Scan at the same time each day.</h4>
+            <p>Wound appearance changes throughout the day. Scanning at a consistent time (e.g. each morning) provides cleaner trend data.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="num">TIP 05</div>
+          <div>
+            <h4>When in doubt, consult.</h4>
+            <p>WoundVision provides decision support, not diagnosis. Persistent worsening, increased pain, or signs of infection always warrant clinical review.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Wound<em>Vision</em></h3>
+        <p>An Edge-AI based diabetic foot ulcer monitoring device. Built at the Department of Electrical Engineering, Universiti Malaya.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="download.html">Download App</a></li>
+          <li><a href="setup.html">Setup Guide</a></li>
+          <li><a href="guide.html">User Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">The Problem</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="#">Progress Report</a></li>
+          <li><a href="#">Acknowledgements</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:woundvision@um.edu.my">woundvision@um.edu.my</a></li>
+          <li><a href="#">Faculty of Engineering</a></li>
+          <li><a href="#">Universiti Malaya</a></li>
+          <li><a href="#">50603 Kuala Lumpur</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 WOUNDVISION · RM-4 · UNIVERSITI MALAYA</div>
+      <div>KIE3012 · INTEGRATED DESIGN PROJECT 2025/26</div>
+    </div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
